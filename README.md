@@ -39,38 +39,22 @@ sounds, and confetti.
 
 ## Build / run
 
-Requires Node 22+ for the optional copy step (the game itself needs nothing):
+Requires Node 22+ for the hand-in step (the game itself needs nothing):
 
 ```sh
-node main.ts        # copies game/ to out/ and prints a summary
-# then open out/index.html (or game/index.html directly) in a browser
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+# copies game/ and screenshots/ into out/ and writes out/dossier.json
+# then open out/game/index.html (or game/index.html directly) in a browser
 ```
 
 ## Project layout
 
 ```
-main.ts            Node entry point: copies game/ -> out/
-game/index.html    The entire game (single self-contained file)
-screenshots/       Real screenshots of the game running
-README.md          This file
-LICENSE            MIT
+main.ts                 Node entry point: copies game/ + screenshots/ to the
+                        output directory and writes dossier.json there
+vendor/makefun-game.ts  make.fun kit library, copied unchanged
+game/index.html         The entire game (single self-contained file)
+screenshots/            Real screenshots of the game running
+README.md               This file
+LICENSE                 MIT
 ```
-
-## Submission TODOs (not done yet)
-
-Prepared locally for the make.fun "Make the best soccer game" bounty
-($100, 50 paid places, deadline 2026-12-09 00:00 Asia/Shanghai). Before any
-submission, the following still need the account owner's review/action:
-
-- [ ] **TODO — vendor file:** add `vendor/makefun-game.ts` copied **unchanged**
-      from the official make.fun kit. It is intentionally **not** included or
-      recreated here; do not fabricate it.
-- [ ] **TODO — GitHub:** create the public repository, push this folder with
-      `main.ts` in the repo root, and note the exact commit to submit.
-- [ ] **TODO — account & wallet:** register/log in on make.fun and connect a
-      Solana wallet (e.g. MetaMask's Solana account or Phantom) to receive
-      USDC if placed. Never share a seed phrase or private key.
-- [ ] **TODO — AI transcripts:** attach the AI session transcripts required by
-      the bounty rules.
-- [ ] **TODO — final check:** re-read the bounty page rules at submission time
-      and confirm file layout, screenshots, and deadline.
