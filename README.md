@@ -1,5 +1,10 @@
 # Turbo Pitch ⚽
 
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/longlong520dandan-eng/turbo-pitch-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/longlong520dandan-eng/turbo-pitch-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
+
 A fast, complete 6-a-side soccer game that runs **offline in a desktop browser
 from static files** — no build step, no network requests, no external assets.
 All art is drawn on a `<canvas>` and all sound is synthesized with WebAudio.
